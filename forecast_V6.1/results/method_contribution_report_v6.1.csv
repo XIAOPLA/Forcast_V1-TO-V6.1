@@ -1,0 +1,18 @@
+﻿方法,方法类型,被测试次数,胜出次数,胜出率(%),Top3次数,Top3率(%),平均MASE,中位MASE,平均总量误差,平均排名,覆盖模式数,被测试模式分布,胜出模式分布
+median_5,原有方法,680,243,35.74,315,46.32,0.6806,0.4444,54.29,3.59,3,erratic:31; intermittent:503; sparse:146,erratic:6; intermittent:146; sparse:91
+tsb_opt,原有方法,573,120,20.94,347,60.56,0.5178,0.3532,50.74,3.05,2,intermittent:503; lumpy:70,intermittent:106; lumpy:14
+adida,V6新增,750,111,14.8,420,56.0,0.6535,0.5,52.0,3.33,4,erratic:31; intermittent:503; lumpy:70; sparse:146,erratic:7; intermittent:76; lumpy:13; sparse:15
+theta,V6新增,380,87,22.89,269,70.79,0.6577,0.4487,125.81,2.74,3,erratic:31; seasonal:205; stable:144,erratic:4; seasonal:62; stable:21
+interval_based,原有方法,719,86,11.96,308,42.84,0.7105,0.547,58.14,3.75,3,intermittent:503; lumpy:70; sparse:146,intermittent:67; lumpy:5; sparse:14
+ma_5,原有方法,213,82,38.5,156,73.24,0.5473,0.3455,127.44,2.41,2,all_zero:69; stable:144,all_zero:52; stable:30
+optimized_hw,V6新增,276,77,27.9,178,64.49,0.9159,0.5147,112.73,2.63,2,seasonal:205; trending:71,seasonal:53; trending:24
+croston,V6新增,719,75,10.43,355,49.37,0.6362,0.4823,54.8,3.46,3,intermittent:503; lumpy:70; sparse:146,intermittent:50; lumpy:8; sparse:17
+sba,原有方法,719,73,10.15,408,56.75,0.6241,0.4991,52.69,3.22,3,intermittent:503; lumpy:70; sparse:146,intermittent:58; lumpy:6; sparse:9
+seasonal_naive,原有方法,205,58,28.29,152,74.15,0.8561,0.4724,101.57,2.52,1,seasonal:205,seasonal:58
+optimized_des,原有方法,276,48,17.39,205,74.28,0.8876,0.5093,85.08,2.63,2,seasonal:205; trending:71,seasonal:32; trending:16
+ma_3,原有方法,144,45,31.25,91,63.19,0.6828,0.491,213.95,2.88,1,stable:144,stable:45
+optimized_ses,原有方法,213,43,20.19,158,74.18,0.5354,0.3562,131.12,2.49,2,all_zero:69; stable:144,all_zero:17; stable:26
+winsorized,V6新增,101,33,32.67,68,67.33,0.8679,0.3624,69.69,2.86,2,erratic:31; lumpy:70,erratic:9; lumpy:24
+weighted_ma_5,V6新增,144,22,15.28,100,69.44,0.6319,0.4559,168.43,2.77,1,stable:144,stable:22
+naive_drift,V6新增,102,22,21.57,49,48.04,1.6717,0.9096,106.47,3.17,2,erratic:31; trending:71,erratic:5; trending:17
+damped_trend,V6新增,71,14,19.72,69,97.18,1.3325,0.5035,75.78,2.07,1,trending:71,trending:14

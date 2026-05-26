@@ -1,0 +1,13 @@
+﻿实验ID,受影响物料数,平均MASE变化_仅受影响,最大MASE上升,平均总量误差变化_仅受影响,替代方法分布
+seasonal_remove_naive_drift,3,0.108515,0.169249,4.241516,optimized_des:1; optimized_ses:1; optimized_hw:1
+trending_remove_theta,2,0.006976,0.013034,5.717936,seasonal_naive:1; optimized_des:1
+trending_remove_optimized_ses,2,0.028788,0.057434,5.144276,damped_trend:2
+trending_remove_theta_optimized_ses,4,0.017882,0.057434,5.431106,damped_trend:2; seasonal_naive:1; optimized_des:1
+sparse_remove_weighted_ma_5,3,0.106794,0.15015,2.443193,median_5:1; tsb_opt:1; croston:1
+erratic_remove_tsb_opt,1,0.120701,0.120701,2.884756,ma_3:1
+erratic_remove_croston,1,0.272984,0.272984,2.402263,winsorized:1
+erratic_remove_optimized_ses,1,0.058328,0.058328,2.461425,theta:1
+erratic_remove_sba,2,0.07216,0.081831,13.096363,ma_3:1; median_5:1
+erratic_remove_theta,2,0.062418,0.092403,1.222009,tsb_opt:1; ma_5:1
+erratic_remove_low_win_intermittent_methods,4,0.134501,0.272984,7.869936,ma_3:2; median_5:1; winsorized:1
+erratic_remove_all_low_win_extensions,7,0.11118,0.272984,5.430111,ma_3:3; winsorized:2; median_5:1; ma_5:1
